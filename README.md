@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Website CV Mulyapartama
 
-## Getting Started
+Company profile + katalog sparepart traktor & harvester, checkout lewat WhatsApp.
+Next.js (App Router) + Tailwind CSS, tanpa database. Siap deploy ke Vercel.
 
-First, run the development server:
+## Menjalankan di komputer
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # buka http://localhost:3000
+npm run build    # cek build produksi
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Mengganti nomor WhatsApp & data toko
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Semua ada di **`src/config/site.ts`**:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `whatsapp`: nomor format internasional tanpa `+` dan spasi. Contoh `0812-3456-7890` jadi `"6281234567890"`.
+- `whatsappTampil`: nomor yang tampil di halaman.
+- `alamat`, `jamOperasional`, `mapsEmbedUrl`, `mapsLink`, `url` (domain asli untuk SEO).
 
-## Learn More
+> Nomor bawaan `6280000000000` adalah **nomor palsu**. Wajib diganti sebelum website online.
 
-To learn more about Next.js, take a look at the following resources:
+## Menambah / mengubah produk
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Edit **`src/data/products.json`**. Satu produk:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```json
+{
+  "id": "filter-oli-tf70",
+  "nama": "Filter Oli Mesin TF70 / TF85",
+  "kode": "MP-FO-105",
+  "kategori": "Traktor",
+  "kompatibel": ["TF70", "TF85"],
+  "harga": 45000,
+  "stok": 120,
+  "gambar": "/produk/filter-oli.webp",
+  "deskripsi": "Penjelasan singkat produk.",
+  "unggulan": true
+}
+```
 
-## Deploy on Vercel
+- `id`: unik, huruf kecil dan tanda `-` saja (jadi alamat `/produk/<id>`).
+- `kategori`: hanya `"Traktor"` atau `"Harvester"`.
+- `harga` dan `stok`: angka tanpa titik. Stok `0` = tombol beli nonaktif.
+- `unggulan: true`: tampil di Beranda (maks. 6).
+- `gambar`: taruh foto di `public/produk/` lalu tulis `/produk/nama-file.jpg`. Foto persegi (mis. 800×800) paling rapi. Gambar otomatis dioptimasi oleh next/image.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Gambar contoh yang ada sekarang dibuat oleh `node scripts/make-placeholders.mjs` (jangan jalankan lagi setelah memakai foto asli, karena akan menimpa file dengan nama sama).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deploy ke Vercel
+
+1. Push folder ini ke GitHub.
+2. Masuk ke https://vercel.com (login pakai GitHub) > **Add New… > Project** > pilih repo ini > **Deploy**. Tidak perlu setting tambahan.
+3. Setiap kali `products.json` atau file lain diubah dan di-push ke GitHub, Vercel otomatis deploy ulang.
+4. Kalau sudah punya domain, tambahkan di **Project > Settings > Domains**, lalu ganti `url` di `src/config/site.ts`.
