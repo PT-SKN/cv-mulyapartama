@@ -1,28 +1,21 @@
 /**
  * PENGATURAN UTAMA WEBSITE
- * Ganti data di bawah ini sesuai data asli CV Mulyapartama.
+ * Nomor WhatsApp cukup diganti di sini; semua tombol ikut berubah.
  */
 export const siteConfig = {
-  nama: "CV Mulyapartama",
+  nama: "CV Mulya Partama",
+  namaPendek: "Mulya Partama",
 
-  // Nomor WhatsApp: format internasional TANPA tanda + dan TANPA spasi.
-  // Contoh: 0812-3456-7890  ->  "6281234567890"
-  // Nomor WhatsApp resmi toko.
+  // Format internasional tanpa + dan spasi. 0813-3002-3303 -> "6281330023303"
   whatsapp: "6281330023303",
   whatsappTampil: "0813-3002-3303",
 
-  alamat: "Jl. Contoh Raya No. 1, Kota Contoh, Jawa Timur",
-  jamOperasional: [
-    { hari: "Senin – Sabtu", jam: "08.00 – 17.00" },
-    { hari: "Minggu & tanggal merah", jam: "Tutup (chat WA tetap dibalas)" },
-  ],
+  alamat: "Jl. Kedungdoro 161, Surabaya",
+  mapsLink: "https://www.google.com/maps/search/?api=1&query=Jl.+Kedungdoro+161+Surabaya",
+  mapsEmbedUrl: "https://www.google.com/maps?q=Jl.+Kedungdoro+161+Surabaya&output=embed",
 
-  // Link Google Maps. Buka lokasi di Google Maps > Bagikan > Sematkan peta,
-  // lalu salin isi src="..." ke sini.
-  mapsEmbedUrl:
-    "https://www.google.com/maps?q=Surabaya,+Jawa+Timur&output=embed",
-  mapsLink: "https://maps.google.com/?q=Surabaya,+Jawa+Timur",
+  // true = tampilkan catatan "Katalog contoh" (ubah ke false setelah data produk asli diisi)
+  katalogContoh: true,
 
-  // Ganti dengan domain asli setelah deploy (dipakai untuk SEO).
   url: "https://cvmulyapartama.com",
 } as const;

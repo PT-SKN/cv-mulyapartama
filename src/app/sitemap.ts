@@ -1,11 +1,13 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
-import { products } from "@/lib/products";
+import { kategori, mesin, products } from "@/lib/catalog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = siteConfig.url;
+  const u = (p: string) => ({ url: `${siteConfig.url}${p}` });
   return [
-    ...["", "/katalog", "/tentang", "/kontak"].map((p) => ({ url: `${base}${p}` })),
-    ...products.map((p) => ({ url: `${base}/produk/${p.id}` })),
+    ...["", "/katalog", "/tentang", "/kontak"].map(u),
+    ...Object.keys(kategori).map((k) => u(`/katalog/${k}`)),
+    ...Object.keys(mesin).map((m) => u(`/mesin/${m}`)),
+    ...products.map((p) => u(`/produk/${p.slug}`)),
   ];
 }

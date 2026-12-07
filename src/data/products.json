@@ -1,146 +1,422 @@
 [
   {
-    "id": "filter-oli-tf70",
-    "nama": "Filter Oli Mesin TF70 / TF85",
-    "kode": "MP-FO-105",
-    "kategori": "Traktor",
-    "kompatibel": ["TF70", "TF85", "TF105"],
-    "harga": 45000,
-    "stok": 120,
-    "gambar": "/produk/filter-oli.webp",
-    "deskripsi": "Filter oli untuk mesin diesel traktor tangan. Menyaring kotoran supaya oli tetap bersih dan mesin awet. Ganti tiap 200 jam kerja.",
-    "unggulan": true
+    "slug": "ball-bearing-6204",
+    "kode": "6204",
+    "nama": "Ball bearing 6204",
+    "kategori": "bearing",
+    "gambar": "bearing",
+    "foto": "",
+    "keterangan": "20 × 47 × 14 mm",
+    "mesin": [
+      "pompa",
+      "konveyor"
+    ],
+    "spekDiminta": "",
+    "satuan": "pcs",
+    "harga": 0
   },
   {
-    "id": "filter-solar-tf",
-    "nama": "Filter Solar Mesin Diesel TF",
-    "kode": "MP-FS-085",
-    "kategori": "Traktor",
-    "kompatibel": ["TF70", "TF85", "TS190"],
-    "harga": 38000,
-    "stok": 95,
-    "gambar": "/produk/filter-solar.webp",
-    "deskripsi": "Filter solar untuk menyaring air dan kotoran dari bahan bakar. Mesin jadi lebih gampang hidup dan tarikannya stabil.",
-    "unggulan": true
+    "slug": "ball-bearing-6205",
+    "kode": "6205",
+    "nama": "Ball bearing 6205",
+    "kategori": "bearing",
+    "gambar": "bearing",
+    "foto": "",
+    "keterangan": "25 × 52 × 15 mm",
+    "mesin": [
+      "pompa",
+      "konveyor"
+    ],
+    "spekDiminta": "",
+    "satuan": "pcs",
+    "harga": 0
   },
   {
-    "id": "v-belt-b48",
-    "nama": "V-Belt B-48 Traktor Tangan",
-    "kode": "MP-VB-B48",
-    "kategori": "Traktor",
-    "kompatibel": ["Traktor tangan 8.5 HP", "Traktor tangan 10.5 HP"],
-    "harga": 65000,
-    "stok": 60,
-    "gambar": "/produk/v-belt.webp",
-    "deskripsi": "V-belt karet tebal dan lentur untuk penggerak dari mesin ke transmisi. Tahan panas dan tidak gampang slip.",
-    "unggulan": true
+    "slug": "ball-bearing-6206",
+    "kode": "6206",
+    "nama": "Ball bearing 6206",
+    "kategori": "bearing",
+    "gambar": "bearing",
+    "foto": "",
+    "keterangan": "30 × 62 × 16 mm",
+    "mesin": [
+      "pompa",
+      "konveyor"
+    ],
+    "spekDiminta": "",
+    "satuan": "pcs",
+    "harga": 0
   },
   {
-    "id": "bearing-6205",
-    "nama": "Bearing 6205 ZZ",
-    "kode": "MP-BR-6205",
-    "kategori": "Traktor",
-    "kompatibel": ["Roda traktor tangan", "Rotary"],
-    "harga": 32000,
-    "stok": 200,
-    "gambar": "/produk/bearing.webp",
-    "deskripsi": "Bearing tertutup (ZZ) tahan lumpur dan air. Cocok untuk poros roda dan rotary traktor.",
-    "unggulan": false
+    "slug": "pillow-block-ucp-205",
+    "kode": "ucp205",
+    "nama": "Pillow block UCP 205",
+    "kategori": "bearing",
+    "gambar": "pillow",
+    "foto": "",
+    "keterangan": "Untuk as 25 mm",
+    "mesin": [
+      "konveyor",
+      "penggilingan-padi"
+    ],
+    "spekDiminta": "",
+    "satuan": "pcs",
+    "harga": 0
   },
   {
-    "id": "filter-udara-tf",
-    "nama": "Filter Udara Mesin TF",
-    "kode": "MP-FU-070",
-    "kategori": "Traktor",
-    "kompatibel": ["TF70", "TF85"],
-    "harga": 55000,
-    "stok": 40,
-    "gambar": "/produk/filter-udara.webp",
-    "deskripsi": "Filter udara untuk menahan debu sawah masuk ke mesin. Bikin pembakaran lebih sempurna dan solar lebih irit.",
-    "unggulan": false
+    "slug": "pillow-block-ucp-206",
+    "kode": "ucp206",
+    "nama": "Pillow block UCP 206",
+    "kategori": "bearing",
+    "gambar": "pillow",
+    "foto": "",
+    "keterangan": "Untuk as 30 mm",
+    "mesin": [
+      "konveyor",
+      "penggilingan-padi"
+    ],
+    "spekDiminta": "",
+    "satuan": "pcs",
+    "harga": 0
   },
   {
-    "id": "ring-piston-tf85",
-    "nama": "Ring Piston Set TF85",
-    "kode": "MP-RP-085",
-    "kategori": "Traktor",
-    "kompatibel": ["TF85"],
-    "harga": 145000,
-    "stok": 25,
-    "gambar": "/produk/ring-piston.webp",
-    "deskripsi": "Satu set ring piston (kompresi dan oli). Atasi mesin ngebul, oli cepat habis, dan tenaga loyo.",
-    "unggulan": false
+    "slug": "v-belt-a-40",
+    "kode": "a40",
+    "nama": "V-belt A-40",
+    "kategori": "v-belt-pulley",
+    "gambar": "belt",
+    "foto": "",
+    "keterangan": "Tipe A, 40 inci",
+    "mesin": [
+      "penggilingan-padi",
+      "pompa"
+    ],
+    "spekDiminta": "",
+    "satuan": "pcs",
+    "harga": 0
   },
   {
-    "id": "pisau-potong-harvester",
-    "nama": "Pisau Potong Combine Harvester",
-    "kode": "MP-PP-H01",
-    "kategori": "Harvester",
-    "kompatibel": ["Combine harvester padi 4 baris", "Combine harvester padi 5 baris"],
-    "harga": 18000,
-    "stok": 500,
-    "gambar": "/produk/pisau-potong.webp",
-    "deskripsi": "Mata pisau potong (section) baja keras untuk header combine. Tajam dan tahan lama. Harga per biji.",
-    "unggulan": true
+    "slug": "v-belt-b-52",
+    "kode": "b52",
+    "nama": "V-belt B-52",
+    "kategori": "v-belt-pulley",
+    "gambar": "belt",
+    "foto": "",
+    "keterangan": "Tipe B, 52 inci",
+    "mesin": [
+      "penggilingan-padi",
+      "diesel"
+    ],
+    "spekDiminta": "",
+    "satuan": "pcs",
+    "harga": 0
   },
   {
-    "id": "v-belt-harvester-c",
-    "nama": "V-Belt Thresher Harvester",
-    "kode": "MP-VB-H60",
-    "kategori": "Harvester",
-    "kompatibel": ["Combine harvester padi 4 baris"],
-    "harga": 185000,
-    "stok": 30,
-    "gambar": "/produk/v-belt-harvester.webp",
-    "deskripsi": "V-belt penggerak perontok (thresher). Bahan karet kuat untuk beban berat saat panen.",
-    "unggulan": true
+    "slug": "v-belt-b-68",
+    "kode": "b68",
+    "nama": "V-belt B-68",
+    "kategori": "v-belt-pulley",
+    "gambar": "belt",
+    "foto": "",
+    "keterangan": "Tipe B, 68 inci",
+    "mesin": [
+      "penggilingan-padi",
+      "diesel"
+    ],
+    "spekDiminta": "",
+    "satuan": "pcs",
+    "harga": 0
   },
   {
-    "id": "bearing-6306-harvester",
-    "nama": "Bearing 6306 Harvester",
-    "kode": "MP-BR-6306",
-    "kategori": "Harvester",
-    "kompatibel": ["Poros thresher", "Poros auger"],
-    "harga": 78000,
-    "stok": 80,
-    "gambar": "/produk/bearing-harvester.webp",
-    "deskripsi": "Bearing ukuran besar untuk poros perontok dan auger combine harvester. Tahan putaran tinggi dan debu jerami.",
-    "unggulan": false
+    "slug": "pulley-besi-cor",
+    "kode": "pulley",
+    "nama": "Pulley besi cor",
+    "kategori": "v-belt-pulley",
+    "gambar": "pulley",
+    "foto": "",
+    "keterangan": "Alur A atau B",
+    "mesin": [
+      "penggilingan-padi",
+      "diesel",
+      "konveyor"
+    ],
+    "spekDiminta": "Diameter, alur dan lubang as",
+    "satuan": "pcs",
+    "harga": 0
   },
   {
-    "id": "filter-oli-hidrolik",
-    "nama": "Filter Oli Hidrolik Harvester",
-    "kode": "MP-FH-200",
-    "kategori": "Harvester",
-    "kompatibel": ["Combine harvester padi 4 baris", "Combine harvester padi 5 baris"],
-    "harga": 135000,
-    "stok": 35,
-    "gambar": "/produk/filter-hidrolik.webp",
-    "deskripsi": "Filter oli hidrolik untuk menjaga sistem angkat header dan kemudi tetap lancar.",
-    "unggulan": false
+    "slug": "oil-seal-25-x-47-x-7",
+    "kode": "os25",
+    "nama": "Oil seal 25 × 47 × 7",
+    "kategori": "seal-packing",
+    "gambar": "seal",
+    "foto": "",
+    "keterangan": "Ukuran dalam mm",
+    "mesin": [
+      "pompa",
+      "diesel"
+    ],
+    "spekDiminta": "",
+    "satuan": "pcs",
+    "harga": 0
   },
   {
-    "id": "rantai-crawler",
-    "nama": "Rantai Elevator Gabah",
-    "kode": "MP-RE-H10",
-    "kategori": "Harvester",
-    "kompatibel": ["Combine harvester padi 4 baris"],
-    "harga": 425000,
-    "stok": 12,
-    "gambar": "/produk/rantai.webp",
-    "deskripsi": "Rantai elevator untuk mengangkat gabah ke tangki. Baja tempa, tahan aus.",
-    "unggulan": false
+    "slug": "oil-seal-35-x-52-x-7",
+    "kode": "os35",
+    "nama": "Oil seal 35 × 52 × 7",
+    "kategori": "seal-packing",
+    "gambar": "seal",
+    "foto": "",
+    "keterangan": "Ukuran dalam mm",
+    "mesin": [
+      "pompa",
+      "diesel"
+    ],
+    "spekDiminta": "",
+    "satuan": "pcs",
+    "harga": 0
   },
   {
-    "id": "karet-crawler-guide",
-    "nama": "Roller Track Crawler",
-    "kode": "MP-RT-H05",
-    "kategori": "Harvester",
-    "kompatibel": ["Combine harvester padi 4 baris", "Combine harvester padi 5 baris"],
-    "harga": 265000,
-    "stok": 0,
-    "gambar": "/produk/roller-track.webp",
-    "deskripsi": "Roller penahan track karet (crawler). Ganti kalau sudah oblak atau bunyi saat jalan.",
-    "unggulan": false
+    "slug": "o-ring",
+    "kode": "oring",
+    "nama": "O-ring",
+    "kategori": "seal-packing",
+    "gambar": "oring",
+    "foto": "",
+    "keterangan": "Berbagai ukuran",
+    "mesin": [
+      "pompa",
+      "diesel"
+    ],
+    "spekDiminta": "Diameter dalam dan tebal",
+    "satuan": "pcs",
+    "harga": 0
+  },
+  {
+    "slug": "gland-packing",
+    "kode": "packing",
+    "nama": "Gland packing",
+    "kategori": "seal-packing",
+    "gambar": "packing",
+    "foto": "",
+    "keterangan": "Anyaman, dijual per meter",
+    "mesin": [
+      "pompa"
+    ],
+    "spekDiminta": "Ukuran penampang",
+    "satuan": "meter",
+    "harga": 0
+  },
+  {
+    "slug": "rantai-rs-40",
+    "kode": "rs40",
+    "nama": "Rantai RS 40",
+    "kategori": "rantai-gear",
+    "gambar": "chain",
+    "foto": "",
+    "keterangan": "Pitch 12,7 mm",
+    "mesin": [
+      "konveyor"
+    ],
+    "spekDiminta": "Panjang atau jumlah mata",
+    "satuan": "roll",
+    "harga": 0
+  },
+  {
+    "slug": "rantai-rs-50",
+    "kode": "rs50",
+    "nama": "Rantai RS 50",
+    "kategori": "rantai-gear",
+    "gambar": "chain",
+    "foto": "",
+    "keterangan": "Pitch 15,875 mm",
+    "mesin": [
+      "konveyor"
+    ],
+    "spekDiminta": "Panjang atau jumlah mata",
+    "satuan": "roll",
+    "harga": 0
+  },
+  {
+    "slug": "sprocket-rs-40",
+    "kode": "sprocket",
+    "nama": "Sprocket RS 40",
+    "kategori": "rantai-gear",
+    "gambar": "sprocket",
+    "foto": "",
+    "keterangan": "Pasangan rantai RS 40",
+    "mesin": [
+      "konveyor"
+    ],
+    "spekDiminta": "Jumlah gigi dan lubang as",
+    "satuan": "pcs",
+    "harga": 0
+  },
+  {
+    "slug": "kopling-rantai",
+    "kode": "kopling",
+    "nama": "Kopling rantai",
+    "kategori": "rantai-gear",
+    "gambar": "coupling",
+    "foto": "",
+    "keterangan": "Penyambung dua as",
+    "mesin": [
+      "konveyor",
+      "pompa"
+    ],
+    "spekDiminta": "Diameter kedua as",
+    "satuan": "set",
+    "harga": 0
+  },
+  {
+    "slug": "rubber-roll-6-inci",
+    "kode": "roll6",
+    "nama": "Rubber roll 6 inci",
+    "kategori": "part-penggilingan",
+    "gambar": "roll",
+    "foto": "",
+    "keterangan": "Rol karet pemecah kulit",
+    "mesin": [
+      "penggilingan-padi"
+    ],
+    "spekDiminta": "Merek dan tipe mesin",
+    "satuan": "pcs",
+    "harga": 0
+  },
+  {
+    "slug": "rubber-roll-10-inci",
+    "kode": "roll10",
+    "nama": "Rubber roll 10 inci",
+    "kategori": "part-penggilingan",
+    "gambar": "roll",
+    "foto": "",
+    "keterangan": "Rol karet pemecah kulit",
+    "mesin": [
+      "penggilingan-padi"
+    ],
+    "spekDiminta": "Merek dan tipe mesin",
+    "satuan": "pcs",
+    "harga": 0
+  },
+  {
+    "slug": "saringan-mesin-poles",
+    "kode": "saringan",
+    "nama": "Saringan mesin poles",
+    "kategori": "part-penggilingan",
+    "gambar": "screen",
+    "foto": "",
+    "keterangan": "Saringan pemisah dedak",
+    "mesin": [
+      "penggilingan-padi"
+    ],
+    "spekDiminta": "Merek dan tipe mesin",
+    "satuan": "pcs",
+    "harga": 0
+  },
+  {
+    "slug": "batu-poles-beras",
+    "kode": "batu",
+    "nama": "Batu poles beras",
+    "kategori": "part-penggilingan",
+    "gambar": "stone",
+    "foto": "",
+    "keterangan": "Batu penyosoh",
+    "mesin": [
+      "penggilingan-padi"
+    ],
+    "spekDiminta": "Merek dan tipe mesin",
+    "satuan": "pcs",
+    "harga": 0
+  },
+  {
+    "slug": "mangkok-elevator",
+    "kode": "mangkok",
+    "nama": "Mangkok elevator",
+    "kategori": "part-penggilingan",
+    "gambar": "bucket",
+    "foto": "",
+    "keterangan": "Untuk bucket elevator",
+    "mesin": [
+      "penggilingan-padi",
+      "konveyor"
+    ],
+    "spekDiminta": "Lebar mangkok",
+    "satuan": "pcs",
+    "harga": 0
+  },
+  {
+    "slug": "ring-piston",
+    "kode": "ring",
+    "nama": "Ring piston",
+    "kategori": "part-diesel",
+    "gambar": "ring",
+    "foto": "",
+    "keterangan": "Satu set per piston",
+    "mesin": [
+      "diesel"
+    ],
+    "spekDiminta": "Tipe mesin dan oversize",
+    "satuan": "set",
+    "harga": 0
+  },
+  {
+    "slug": "nozzle-injector",
+    "kode": "nozzle",
+    "nama": "Nozzle injector",
+    "kategori": "part-diesel",
+    "gambar": "nozzle",
+    "foto": "",
+    "keterangan": "Penyemprot solar",
+    "mesin": [
+      "diesel"
+    ],
+    "spekDiminta": "Merek dan tipe mesin",
+    "satuan": "pcs",
+    "harga": 0
+  },
+  {
+    "slug": "filter-solar",
+    "kode": "filter",
+    "nama": "Filter solar",
+    "kategori": "part-diesel",
+    "gambar": "filter",
+    "foto": "",
+    "keterangan": "Penyaring bahan bakar",
+    "mesin": [
+      "diesel"
+    ],
+    "spekDiminta": "Merek dan tipe mesin",
+    "satuan": "pcs",
+    "harga": 0
+  },
+  {
+    "slug": "gasket-set",
+    "kode": "gasket",
+    "nama": "Gasket set",
+    "kategori": "part-diesel",
+    "gambar": "gasket",
+    "foto": "",
+    "keterangan": "Set gasket mesin",
+    "mesin": [
+      "diesel"
+    ],
+    "spekDiminta": "Merek dan tipe mesin",
+    "satuan": "set",
+    "harga": 0
+  },
+  {
+    "slug": "cylinder-liner",
+    "kode": "liner",
+    "nama": "Cylinder liner",
+    "kategori": "part-diesel",
+    "gambar": "liner",
+    "foto": "",
+    "keterangan": "Boring mesin diesel",
+    "mesin": [
+      "diesel"
+    ],
+    "spekDiminta": "Merek dan tipe mesin",
+    "satuan": "pcs",
+    "harga": 0
   }
 ]

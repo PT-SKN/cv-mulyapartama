@@ -1,33 +1,62 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
-import WhatsAppNumber from "./WhatsAppNumber";
+import { kategori, mesin } from "@/lib/catalog";
+import { salam, waLink } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "./icons";
 
 export default function Footer() {
   return (
-    <footer className="mt-16 border-t pb-20 border-gray-200 bg-gray-50">
-      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-3">
+    <footer className="w sec" id="kontak">
+      <div className="ft">
         <div>
-          <p className="text-lg font-bold text-gray-900">{siteConfig.nama}</p>
-          <p className="mt-2 text-gray-600">
-            Sparepart traktor dan combine harvester untuk petani se-Jawa Timur.
+          <h2>Bawa part lamanya ke toko</h2>
+          <p>
+            {siteConfig.alamat}
+            <br />
+            <a href={waLink(`${salam}, saya mau tanya part.`)} target="_blank" rel="noopener noreferrer">
+              <WhatsAppIcon className="h-5 w-5" /> WhatsApp {siteConfig.whatsappTampil}
+            </a>
           </p>
+          <div className="act">
+            <a className="btn yel" target="_blank" rel="noopener noreferrer" href={waLink()}>
+              <WhatsAppIcon /> Chat WhatsApp
+            </a>
+            <a className="btn wht" target="_blank" rel="noopener noreferrer" href={siteConfig.mapsLink}>
+              Buka peta
+            </a>
+          </div>
         </div>
         <div>
-          <p className="font-semibold text-gray-900">Menu</p>
-          <ul className="mt-2 space-y-2 text-gray-600">
-            <li><Link href="/katalog" className="hover:text-brand">Katalog Produk</Link></li>
-            <li><Link href="/tentang" className="hover:text-brand">Tentang Kami</Link></li>
-            <li><Link href="/kontak" className="hover:text-brand">Kontak</Link></li>
+          <h3>Kategori</h3>
+          <ul>
+            {Object.entries(kategori).map(([k, v]) => (
+              <li key={k}>
+                <Link href={`/katalog/${k}`}>{v.nama}</Link>
+              </li>
+            ))}
           </ul>
         </div>
         <div>
-          <p className="font-semibold text-gray-900">Hubungi</p>
-          <WhatsAppNumber className="mt-2 text-gray-900" />
-          <p className="mt-1 text-gray-600">{siteConfig.alamat}</p>
+          <h3>Mesin</h3>
+          <ul>
+            {Object.entries(mesin).map(([k, v]) => (
+              <li key={k}>
+                <Link href={`/mesin/${k}`}>{v.nama}</Link>
+              </li>
+            ))}
+            <li>
+              <Link href="/tentang">Tentang kami</Link>
+            </li>
+            <li>
+              <Link href="/kontak">Lokasi toko</Link>
+            </li>
+          </ul>
         </div>
       </div>
-      <p className="border-t border-gray-200 px-4 py-4 text-center text-sm text-gray-500">
-        © {siteConfig.nama}. Semua merek dagang milik pemiliknya masing-masing.
+      <p style={{ marginTop: 32, color: "#b1b6c2", fontSize: 14 }}>
+        {siteConfig.nama}.
+        {siteConfig.katalogContoh && " Katalog contoh dengan gambar ilustrasi."} Stok, merek dan harga dikonfirmasi lewat
+        WhatsApp.
       </p>
     </footer>
   );

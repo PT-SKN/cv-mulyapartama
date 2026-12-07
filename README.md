@@ -1,57 +1,32 @@
-# Website CV Mulyapartama
+# Website CV Mulya Partama
 
-Company profile + katalog sparepart traktor & harvester, checkout lewat WhatsApp.
-Next.js (App Router) + Tailwind CSS, tanpa database. Siap deploy ke Vercel.
-
-## Menjalankan di komputer
+Toko sparepart mesin industri, Jl. Kedungdoro 161, Surabaya. Katalog + laci pesanan yang dikirim lewat WhatsApp.
+Next.js (App Router) + Tailwind CSS, tanpa database. Deploy otomatis ke Vercel dari branch `main`.
 
 ```bash
 npm install
-npm run dev      # buka http://localhost:3000
-npm run build    # cek build produksi
+npm run dev      # http://localhost:3000
+npm run build
 npm run lint
 ```
 
-## Mengganti nomor WhatsApp & data toko
+## Nomor WhatsApp, alamat, peta
+Semua di **`src/config/site.ts`**. `whatsapp` memakai format `62…` tanpa `+` dan spasi.
+`katalogContoh: true` menampilkan catatan "Katalog contoh"; ubah ke `false` setelah data produk asli diisi.
 
-Semua ada di **`src/config/site.ts`**:
+## Produk
+Edit **`src/data/products.json`**:
 
-- `whatsapp`: nomor format internasional tanpa `+` dan spasi. Contoh `0812-3456-7890` jadi `"6281234567890"`.
-- `whatsappTampil`: nomor yang tampil di halaman.
-- `alamat`, `jamOperasional`, `mapsEmbedUrl`, `mapsLink`, `url` (domain asli untuk SEO).
+| Kolom | Isi |
+|---|---|
+| `slug` | alamat halaman, huruf kecil dan `-` (jadi `/produk/<slug>`) |
+| `kode`, `nama`, `keterangan` | ikut dicari di kolom pencarian |
+| `kategori` | `bearing`, `v-belt-pulley`, `seal-packing`, `rantai-gear`, `part-penggilingan`, `part-diesel` |
+| `mesin` | daftar dari `penggilingan-padi`, `diesel`, `konveyor`, `pompa` |
+| `gambar` | nama gambar SVG: bearing, pillow, belt, pulley, seal, oring, packing, chain, sprocket, coupling, roll, screen, stone, bucket, ring, nozzle, filter, gasket, liner |
+| `foto` | opsional, mis. `/produk/6205.jpg` (taruh di `public/produk/`). Kalau kosong, pakai gambar SVG |
+| `spekDiminta` | pertanyaan yang muncul di halaman produk (mis. "Jumlah gigi dan lubang as"); kosongkan bila tidak perlu |
+| `satuan` | pcs, set, meter, roll |
+| `harga` | angka tanpa titik; `0` = tampil "Tanya harga" |
 
-> Nomor saat ini: 0813-3002-3303 (`6281330023303`).
-
-## Menambah / mengubah produk
-
-Edit **`src/data/products.json`**. Satu produk:
-
-```json
-{
-  "id": "filter-oli-tf70",
-  "nama": "Filter Oli Mesin TF70 / TF85",
-  "kode": "MP-FO-105",
-  "kategori": "Traktor",
-  "kompatibel": ["TF70", "TF85"],
-  "harga": 45000,
-  "stok": 120,
-  "gambar": "/produk/filter-oli.webp",
-  "deskripsi": "Penjelasan singkat produk.",
-  "unggulan": true
-}
-```
-
-- `id`: unik, huruf kecil dan tanda `-` saja (jadi alamat `/produk/<id>`).
-- `kategori`: hanya `"Traktor"` atau `"Harvester"`.
-- `harga` dan `stok`: angka tanpa titik. Stok `0` = tombol beli nonaktif.
-- `unggulan: true`: tampil di Beranda (maks. 6).
-- `gambar`: taruh foto di `public/produk/` lalu tulis `/produk/nama-file.jpg`. Foto persegi (mis. 800×800) paling rapi. Gambar otomatis dioptimasi oleh next/image.
-
-Gambar contoh yang ada sekarang dibuat oleh `node scripts/make-placeholders.mjs` (jangan jalankan lagi setelah memakai foto asli, karena akan menimpa file dengan nama sama).
-
-## Deploy ke Vercel
-
-1. Push folder ini ke GitHub.
-2. Masuk ke https://vercel.com (login pakai GitHub) > **Add New… > Project** > pilih repo ini > **Deploy**. Tidak perlu setting tambahan.
-3. Setiap kali `products.json` atau file lain diubah dan di-push ke GitHub, Vercel otomatis deploy ulang.
-4. Kalau sudah punya domain, tambahkan di **Project > Settings > Domains**, lalu ganti `url` di `src/config/site.ts`.
+Nama kategori & mesin ada di `src/lib/catalog.ts`.
