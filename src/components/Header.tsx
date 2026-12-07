@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { useCart } from "@/lib/cart";
 import { CartIcon } from "./icons";
+import WhatsAppNumber from "./WhatsAppNumber";
 
 const nav = [
   { href: "/", label: "Beranda" },
@@ -21,6 +22,12 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-gray-200 bg-white/95 backdrop-blur">
+      <div className="bg-gray-900 text-sm text-white">
+        <div className="mx-auto flex h-9 max-w-6xl items-center justify-between gap-3 px-4">
+          <span className="hidden text-gray-300 sm:inline">Pesan & tanya stok lewat WhatsApp</span>
+          <WhatsAppNumber className="text-white [&_svg]:text-wa" iconClassName="h-4 w-4" />
+        </div>
+      </div>
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4">
         <Link href="/" className="flex items-center gap-2" onClick={() => setOpen(false)}>
           <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand text-lg font-extrabold text-white">

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { WhatsAppIcon } from "@/components/icons";
+import WhatsAppNumber from "@/components/WhatsAppNumber";
 import { siteConfig } from "@/config/site";
 import { generalMessage, waLink } from "@/lib/whatsapp";
 
@@ -18,7 +19,7 @@ export default function KontakPage() {
         <div className="space-y-6">
           <div>
             <h2 className="text-sm font-semibold uppercase tracking-wide text-gray-500">WhatsApp</h2>
-            <p className="mt-1 text-xl font-bold text-gray-900">{siteConfig.whatsappTampil}</p>
+            <WhatsAppNumber className="mt-1 text-xl text-gray-900" iconClassName="h-6 w-6" />
             <a
               href={waLink(generalMessage)}
               target="_blank"

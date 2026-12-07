@@ -20,7 +20,7 @@ Semua ada di **`src/config/site.ts`**:
 - `whatsappTampil`: nomor yang tampil di halaman.
 - `alamat`, `jamOperasional`, `mapsEmbedUrl`, `mapsLink`, `url` (domain asli untuk SEO).
 
-> Nomor bawaan `6280000000000` adalah **nomor palsu**. Wajib diganti sebelum website online.
+> Nomor saat ini: 0813-3002-3303 (`6281330023303`).
 
 ## Menambah / mengubah produk
 

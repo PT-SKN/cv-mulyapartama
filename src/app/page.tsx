@@ -1,6 +1,7 @@
 import Link from "next/link";
 import ProductCard from "@/components/ProductCard";
 import { WhatsAppIcon } from "@/components/icons";
+import WhatsAppNumber from "@/components/WhatsAppNumber";
 import { siteConfig } from "@/config/site";
 import { featuredProducts } from "@/lib/products";
 import { generalMessage, waLink } from "@/lib/whatsapp";
@@ -99,7 +100,7 @@ export default function Home() {
             Kirim foto part lama atau sebut model mesinnya. Tim kami bantu carikan.
           </p>
           <div className="mt-6 grid gap-2 text-gray-200 sm:grid-cols-3">
-            <p><span className="block text-sm text-gray-400">WhatsApp</span>{siteConfig.whatsappTampil}</p>
+            <p><span className="block text-sm text-gray-400">WhatsApp</span><WhatsAppNumber className="text-white [&_svg]:text-wa" /></p>
             <p><span className="block text-sm text-gray-400">Alamat</span>{siteConfig.alamat}</p>
             <p><span className="block text-sm text-gray-400">Jam buka</span>{siteConfig.jamOperasional[0].hari}, {siteConfig.jamOperasional[0].jam}</p>
           </div>

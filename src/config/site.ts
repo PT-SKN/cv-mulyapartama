@@ -7,9 +7,9 @@ export const siteConfig = {
 
   // Nomor WhatsApp: format internasional TANPA tanda + dan TANPA spasi.
   // Contoh: 0812-3456-7890  ->  "6281234567890"
-  // PERHATIAN: nomor di bawah ini PALSU (contoh). Wajib diganti sebelum online.
-  whatsapp: "6280000000000",
-  whatsappTampil: "0800-0000-0000 (contoh)",
+  // Nomor WhatsApp resmi toko.
+  whatsapp: "6281330023303",
+  whatsappTampil: "0813-3002-3303",
 
   alamat: "Jl. Contoh Raya No. 1, Kota Contoh, Jawa Timur",
   jamOperasional: [

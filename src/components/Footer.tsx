@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
+import WhatsAppNumber from "./WhatsAppNumber";
 
 export default function Footer() {
   return (
@@ -21,7 +22,7 @@ export default function Footer() {
         </div>
         <div>
           <p className="font-semibold text-gray-900">Hubungi</p>
-          <p className="mt-2 text-gray-600">WA: {siteConfig.whatsappTampil}</p>
+          <WhatsAppNumber className="mt-2 text-gray-900" />
           <p className="mt-1 text-gray-600">{siteConfig.alamat}</p>
         </div>
       </div>
