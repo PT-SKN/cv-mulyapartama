@@ -24,5 +24,5 @@ export const siteConfig = {
   mapsLink: "https://maps.google.com/?q=Surabaya,+Jawa+Timur",
 
   // Ganti dengan domain asli setelah deploy (dipakai untuk SEO).
-  url: "https://cv-mulyapartama.vercel.app",
+  url: "https://cvmulyapartama.com",
 } as const;
