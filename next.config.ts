@@ -3,6 +3,14 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   /* config options here */
   cacheComponents: true,
+  images: {
+    // Foto produk diambil dari CDN Shopee (lihat data-import/shopee-photos.txt).
+    remotePatterns: [
+      new URL("https://cf.shopee.co.id/file/**"),
+      new URL("https://down-id.img.susercontent.com/file/**"),
+    ],
+    maximumRedirects: 3,
+  },
   partialPrefetching: true,
   // URL lama (sebelum redesign) dialihkan permanen.
   async redirects() {

@@ -224,3 +224,5 @@ dialog.drawer::backdrop { background: #0009; }
 .det .mk .btn { flex: 1 1 160px; }
 .more { margin-top: 32px; width: 100%; max-width: 360px; }
 .card b { overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.pic.foto { background: #fff; }
+.pic.foto img { object-fit: contain; }

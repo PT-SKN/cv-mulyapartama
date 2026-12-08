@@ -2,6 +2,8 @@
 // Pakai: node scripts/import-shopee.mjs data-import/shopee-catalogue.csv
 // Kolom CSV: shopee_product_id,name,part_number,brand_on_shopee,price_idr,stock,status
 // Kolom tambahan opsional: image_url (link foto), shopee_url (link produk)
+// Foto: kalau ada data-import/shopee-photos.txt (baris "<nama-file>_<itemid>.jpg <hash>"),
+// foto diambil dari https://cf.shopee.co.id/file/<hash> sesuai shopee_product_id.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 
 const file = process.argv[2];
@@ -33,6 +35,17 @@ function parseCSV(text) {
 }
 
 const has = (s, re) => re.test(s);
+
+const photoFile = new URL("../data-import/shopee-photos.txt", import.meta.url);
+const photos = new Map();
+if (existsSync(photoFile)) {
+  for (const line of readFileSync(photoFile, "utf8").split(/\r?\n/)) {
+    const [name, hash] = line.trim().split(/\s+/);
+    if (!name || !hash || !/^[a-z0-9-]+$/i.test(hash)) continue;
+    const id = name.replace(/\.jpe?g$/i, "").split("_").pop();
+    if (/^\d+$/.test(id)) photos.set(id, `https://cf.shopee.co.id/file/${hash}`);
+  }
+}
 
 // Kategori jenis part (urutan menentukan prioritas)
 const KATEGORI = [
@@ -81,7 +94,7 @@ const out = rows.map((r) => {
     nama,
     kategori,
     gambar: ART[kategori],
-    foto: r.image_url || "",
+    foto: r.image_url || photos.get(r.shopee_product_id) || "",
     keterangan: [merek, pn && `No. part ${pn}`].filter(Boolean).join(" · "),
     mesin,
     spekDiminta: "",
@@ -96,7 +109,7 @@ out.sort((a, b) => a.nama.localeCompare(b.nama, "id"));
 const target = new URL("../src/data/products.json", import.meta.url);
 writeFileSync(target, JSON.stringify(out, null, 1) + "\n");
 const count = (k) => Object.entries(out.reduce((m, p) => ((m[p[k]] = (m[p[k]] || 0) + 1), m), {}));
-console.log(`${out.length} produk ditulis ke src/data/products.json`);
+console.log(`${out.length} produk ditulis ke src/data/products.json (${out.filter((p) => p.foto).length} dengan foto)`);
 console.log("Kategori:", count("kategori"));
 console.log("Mesin:", Object.entries(out.flatMap((p) => p.mesin).reduce((m, x) => ((m[x] = (m[x] || 0) + 1), m), {})));
 if (!existsSync(target)) process.exit(1);

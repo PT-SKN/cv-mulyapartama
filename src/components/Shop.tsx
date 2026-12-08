@@ -40,7 +40,7 @@ export default function Shop({
         <div>
           <CatalogView title={title} products={products} />
           <p className="note" style={{ marginTop: 32 }}>
-            {siteConfig.katalogContoh ? "Katalog contoh dengan gambar ilustrasi. " : "Gambar adalah ilustrasi. "}
+            {siteConfig.katalogContoh ? "Katalog contoh dengan gambar ilustrasi. " : "Foto dari toko Shopee kami. "}
             Harga dan stok mengikuti toko Shopee kami; ketersediaan dikonfirmasi lewat WhatsApp.
           </p>
         </div>

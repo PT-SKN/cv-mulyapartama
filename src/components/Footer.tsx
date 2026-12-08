@@ -57,7 +57,7 @@ export default function Footer() {
       </div>
       <p style={{ marginTop: 32, color: "#b1b6c2", fontSize: 14 }}>
         {siteConfig.nama}.
-        {siteConfig.katalogContoh ? " Katalog contoh dengan gambar ilustrasi." : " Gambar produk adalah ilustrasi."} Stok
+        {siteConfig.katalogContoh ? " Katalog contoh dengan gambar ilustrasi." : " Foto produk dari toko Shopee kami."} Stok
         dan harga dikonfirmasi lewat WhatsApp.
       </p>
     </footer>

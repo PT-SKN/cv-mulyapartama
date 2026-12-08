@@ -103,7 +103,7 @@ export default async function ProdukPage({ params }: PageProps<"/produk/[slug]">
             </div>
           </dl>
           <p className="note" style={{ marginTop: 16 }}>
-            {siteConfig.katalogContoh ? "Katalog contoh dengan gambar ilustrasi. " : "Gambar adalah ilustrasi. "}
+            {siteConfig.katalogContoh ? "Katalog contoh dengan gambar ilustrasi. " : "Foto dari toko Shopee kami. "}
             Harga dan stok mengikuti toko Shopee kami; ketersediaan dikonfirmasi lewat WhatsApp.
           </p>
         </div>
