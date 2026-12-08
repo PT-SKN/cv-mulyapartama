@@ -36,6 +36,9 @@ function parseCSV(text) {
 
 const has = (s, re) => re.test(s);
 
+// ID toko Shopee cv.mulyapartama (dari link produk): dipakai untuk link langsung ke tiap produk.
+const SHOPEE_SHOP_ID = "1637519939";
+
 const photoFile = new URL("../data-import/shopee-photos.txt", import.meta.url);
 const photos = new Map();
 if (existsSync(photoFile)) {
@@ -101,7 +104,7 @@ const out = rows.map((r) => {
     satuan: /PER SET|\bSET\b/.test(U) ? "set" : "pcs",
     harga: Math.round(Number(r.price_idr) || 0),
     stok: r.stock === "" ? null : Math.max(0, parseInt(r.stock, 10) || 0),
-    shopee: r.shopee_url || "",
+    shopee: r.shopee_url || (/^\d+$/.test(r.shopee_product_id) ? `https://shopee.co.id/product/${SHOPEE_SHOP_ID}/${r.shopee_product_id}` : ""),
     shopeeId: r.shopee_product_id,
   };
 });
