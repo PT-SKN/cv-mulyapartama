@@ -10,10 +10,11 @@ import SearchBox from "./SearchBox";
 
 const nav = [
   { href: "/katalog", label: "Semua part" },
+  { href: "/mesin/diesel", label: "Mesin diesel" },
+  { href: "/mesin/traktor", label: "Traktor" },
   { href: "/mesin/penggilingan-padi", label: "Penggilingan padi" },
-  { href: "/mesin/diesel", label: "Diesel" },
-  { href: "/mesin/konveyor", label: "Konveyor" },
-  { href: "/mesin/pompa", label: "Pompa" },
+  { href: "/mesin/outboard", label: "Outboard" },
+  { href: "/mesin/generator", label: "Generator" },
 ];
 
 export default function Header() {

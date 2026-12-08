@@ -20,7 +20,7 @@ export const siteConfig = {
   tokopedia: "https://tk.tokopedia.com/ZSsKdF7D1/",
 
   // true = tampilkan catatan "Katalog contoh" (ubah ke false setelah data produk asli diisi)
-  katalogContoh: true,
+  katalogContoh: false,
 
   url: "https://cvmulyapartama.com",
 } as const;

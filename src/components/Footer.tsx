@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
-import { kategori, mesin } from "@/lib/catalog";
+import { kategori, mesin, usedKategori, usedMesin } from "@/lib/catalog";
 import { salam, waLink } from "@/lib/whatsapp";
 import { WhatsAppIcon } from "./icons";
 import MarketplaceLinks from "./MarketplaceLinks";
@@ -31,7 +31,7 @@ export default function Footer() {
         <div>
           <h3>Kategori</h3>
           <ul>
-            {Object.entries(kategori).map(([k, v]) => (
+            {Object.entries(kategori).filter(([k]) => usedKategori.has(k)).map(([k, v]) => (
               <li key={k}>
                 <Link href={`/katalog/${k}`}>{v.nama}</Link>
               </li>
@@ -41,7 +41,7 @@ export default function Footer() {
         <div>
           <h3>Mesin</h3>
           <ul>
-            {Object.entries(mesin).map(([k, v]) => (
+            {Object.entries(mesin).filter(([m]) => usedMesin.has(m)).map(([k, v]) => (
               <li key={k}>
                 <Link href={`/mesin/${k}`}>{v.nama}</Link>
               </li>
@@ -57,8 +57,8 @@ export default function Footer() {
       </div>
       <p style={{ marginTop: 32, color: "#b1b6c2", fontSize: 14 }}>
         {siteConfig.nama}.
-        {siteConfig.katalogContoh && " Katalog contoh dengan gambar ilustrasi."} Stok, merek dan harga dikonfirmasi lewat
-        WhatsApp.
+        {siteConfig.katalogContoh ? " Katalog contoh dengan gambar ilustrasi." : " Gambar produk adalah ilustrasi."} Stok
+        dan harga dikonfirmasi lewat WhatsApp.
       </p>
     </footer>
   );

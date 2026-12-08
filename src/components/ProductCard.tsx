@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { formatHarga, formatStok, type Product } from "@/lib/catalog";
+import { formatHarga, formatStok, type Product } from "@/lib/taxonomy";
 import Pic from "./Pic";
 
 export default function ProductCard({ p }: { p: Product }) {

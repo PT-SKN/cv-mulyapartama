@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { formatHarga, getProduct } from "@/lib/catalog";
+import { formatHarga } from "@/lib/taxonomy";
 import { changeQty, onOpenDrawer, useOrder } from "@/lib/order";
 import { salam, waLink } from "@/lib/whatsapp";
 import Pic from "./Pic";
@@ -15,17 +15,22 @@ export default function OrderDrawer() {
 
   useEffect(() => onOpenDrawer(() => ref.current?.showModal()), []);
 
-  const lines = order
-    .map((x) => ({ ...x, p: getProduct(x.slug)! }))
-    .filter((x) => x.p);
+  const lines = order.map((x) => ({ ...x, p: x }));
   const semuaBerharga = lines.length > 0 && lines.every((x) => x.p.harga > 0);
   const total = lines.reduce((t, x) => t + x.n * x.p.harga, 0);
 
   const pesan =
     `${salam}, saya mau pesan` +
     (lines.length
-      ? ":\n" + lines.map((x) => `- ${x.p.nama}${x.spek ? ` (${x.spek})` : ""}, ${x.n} ${x.p.satuan}`).join("\n")
+      ? ":\n" +
+        lines
+          .map(
+            (x) =>
+              `- ${x.p.nama}${x.p.kode && !x.p.nama.includes(x.p.kode) ? ` [${x.p.kode}]` : ""}${x.spek ? ` (${x.spek})` : ""}, ${x.n} ${x.p.satuan}${x.p.harga > 0 ? ` @ ${formatHarga(x.p.harga)}` : ""}`,
+          )
+          .join("\n")
       : " sparepart.") +
+    (semuaBerharga ? `\nTotal: ${formatHarga(total)} (belum ongkir)` : "") +
     (nama.trim() ? `\nNama: ${nama.trim()}` : "") +
     (kota.trim() ? `\nKirim ke: ${kota.trim()}` : "") +
     (catatan.trim() ? `\nCatatan: ${catatan.trim()}` : "") +

@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Shop from "@/components/Shop";
-import { mesin, products } from "@/lib/catalog";
+import { mesin, products, usedMesin } from "@/lib/catalog";
 
 export function generateStaticParams() {
-  return Object.keys(mesin).map((m) => ({ mesin: m }));
+  return [...usedMesin].map((m) => ({ mesin: m }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/mesin/[mesin]">): Promise<Metadata> {

@@ -1,9 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import { addItem, openDrawer } from "@/lib/order";
+import { addItem, openDrawer, type OrderProduct } from "@/lib/order";
 
-export default function AddToOrder({ slug, spekDiminta }: { slug: string; spekDiminta: string }) {
+export default function AddToOrder({ product, spekDiminta }: { product: OrderProduct; spekDiminta: string }) {
   const [spek, setSpek] = useState("");
   return (
     <>
@@ -19,7 +19,7 @@ export default function AddToOrder({ slug, spekDiminta }: { slug: string; spekDi
         className="btn yel"
         style={{ width: "100%" }}
         onClick={() => {
-          addItem(slug, spek);
+          addItem(product, spek);
           setSpek("");
           openDrawer();
         }}

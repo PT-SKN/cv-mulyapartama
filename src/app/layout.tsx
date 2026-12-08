@@ -13,18 +13,18 @@ const archivo = Archivo({ variable: "--font-archivo", subsets: ["latin"], axes: 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: "Sparepart mesin industri Surabaya | CV Mulya Partama",
+    default: "Sparepart Yanmar, mesin diesel & penggilingan padi Surabaya | CV Mulya Partama",
     template: "%s | CV Mulya Partama",
   },
   description:
-    "Toko sparepart mesin industri CV Mulya Partama, Jl. Kedungdoro 161, Surabaya. Bearing, V-belt, seal, rantai, part diesel dan penggilingan padi. Pilih part, kirim pesanan lewat WhatsApp.",
+    "Toko sparepart CV Mulya Partama, Jl. Kedungdoro 161, Surabaya. Part Yanmar untuk mesin diesel, traktor dan rice transplanter, rubber roll penggilingan padi, part outboard Mercury dan generator Yamaha. Pesan lewat WhatsApp, Shopee atau Tokopedia.",
   keywords: [
-    "sparepart mesin industri Surabaya",
-    "toko bearing Surabaya",
-    "V-belt Surabaya",
-    "oil seal",
-    "part penggilingan padi",
-    "part mesin diesel",
+    "sparepart Yanmar Surabaya",
+    "part mesin diesel Yanmar TF",
+    "rubber roll penggilingan padi",
+    "sparepart outboard Mercury",
+    "sparepart generator Yamaha",
+    "sparepart traktor Yanmar",
   ],
   openGraph: { type: "website", locale: "id_ID", siteName: siteConfig.nama },
 };

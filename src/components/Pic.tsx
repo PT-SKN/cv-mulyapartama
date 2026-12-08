@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Art } from "./art/Art";
-import type { Product } from "@/lib/catalog";
+import type { Product } from "@/lib/taxonomy";
 
 /** Foto asli bila ada (kolom "foto" di products.json), kalau tidak pakai gambar SVG. */
 export default function Pic({

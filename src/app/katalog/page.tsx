@@ -3,9 +3,9 @@ import Shop from "@/components/Shop";
 import { products } from "@/lib/catalog";
 
 export const metadata: Metadata = {
-  title: "Katalog sparepart mesin industri",
+  title: "Katalog sparepart",
   description:
-    "Katalog bearing, V-belt, pulley, oil seal, rantai, sprocket, part penggilingan padi dan part mesin diesel. CV Mulya Partama, Surabaya.",
+    "Katalog lengkap sparepart CV Mulya Partama Surabaya: part Yanmar mesin diesel dan traktor, rubber roll penggilingan padi, part outboard Mercury dan generator. Cari dengan nomor part.",
   alternates: { canonical: "/katalog" },
 };
 

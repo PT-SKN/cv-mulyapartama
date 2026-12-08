@@ -43,7 +43,7 @@ export default function SearchBox() {
         name="q"
         type="search"
         aria-label="Cari part"
-        placeholder="Cari 6205, B-52…"
+        placeholder="Cari nama atau nomor part…"
         autoComplete="off"
         enterKeyHint="search"
         maxLength={80}

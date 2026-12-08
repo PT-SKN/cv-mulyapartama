@@ -222,3 +222,5 @@ dialog.drawer::backdrop { background: #0009; }
 .stok.habis { color: #ff8a7a; }
 .mk { margin-top: 10px; }
 .det .mk .btn { flex: 1 1 160px; }
+.more { margin-top: 32px; width: 100%; max-width: 360px; }
+.card b { overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

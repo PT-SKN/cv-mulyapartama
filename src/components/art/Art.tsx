@@ -1,5 +1,5 @@
 import { HERO_ART, SPRITE } from "./sprite";
-import type { PartArt } from "@/lib/catalog";
+import type { PartArt } from "@/lib/taxonomy";
 
 /** Satu kali di layout: definisi gradien + 19 simbol part dari design-reference.html. */
 export function ArtSprite() {

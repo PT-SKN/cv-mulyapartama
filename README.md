@@ -30,3 +30,12 @@ Edit **`src/data/products.json`**:
 | `harga` | angka tanpa titik; `0` = tampil "Tanya harga" |
 
 Nama kategori & mesin ada di `src/lib/catalog.ts`.
+
+## Impor ulang dari Shopee
+Ekspor katalog Shopee ke CSV (kolom: `shopee_product_id,name,part_number,brand_on_shopee,price_idr,stock,status`, opsional `image_url`, `shopee_url`), simpan sebagai `data-import/shopee-catalogue.csv`, lalu:
+
+```bash
+node scripts/import-shopee.mjs data-import/shopee-catalogue.csv
+```
+
+Skrip menulis ulang `src/data/products.json` (kategori dan jenis mesin ditebak dari kata kunci di nama produk; aturannya di bagian atas skrip).
