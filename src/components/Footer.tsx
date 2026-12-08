@@ -3,6 +3,7 @@ import { siteConfig } from "@/config/site";
 import { kategori, mesin } from "@/lib/catalog";
 import { salam, waLink } from "@/lib/whatsapp";
 import { WhatsAppIcon } from "./icons";
+import MarketplaceLinks from "./MarketplaceLinks";
 
 export default function Footer() {
   return (
@@ -25,6 +26,7 @@ export default function Footer() {
               Buka peta
             </a>
           </div>
+          <MarketplaceLinks className="act mk" />
         </div>
         <div>
           <h3>Kategori</h3>

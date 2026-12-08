@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { formatHarga, type Product } from "@/lib/catalog";
+import { formatHarga, formatStok, type Product } from "@/lib/catalog";
 import Pic from "./Pic";
 
 export default function ProductCard({ p }: { p: Product }) {
@@ -10,6 +10,7 @@ export default function ProductCard({ p }: { p: Product }) {
         <b>{p.nama}</b>
         <small>{p.keterangan}</small>
         <strong>{formatHarga(p.harga)}</strong>
+        {formatStok(p.stok) && <small className={p.stok === 0 ? "stok habis" : "stok"}>{formatStok(p.stok)}</small>}
       </Link>
     </li>
   );

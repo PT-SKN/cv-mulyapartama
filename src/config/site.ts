@@ -14,6 +14,11 @@ export const siteConfig = {
   mapsLink: "https://www.google.com/maps/search/?api=1&query=Jl.+Kedungdoro+161+Surabaya",
   mapsEmbedUrl: "https://www.google.com/maps?q=Jl.+Kedungdoro+161+Surabaya&output=embed",
 
+  // Link toko marketplace. Kosongkan ("") untuk menyembunyikan tombolnya.
+  // Contoh: "https://shopee.co.id/namatoko", "https://www.tokopedia.com/namatoko"
+  shopee: "https://shopee.co.id/cv.mulyapartama",
+  tokopedia: "",
+
   // true = tampilkan catatan "Katalog contoh" (ubah ke false setelah data produk asli diisi)
   katalogContoh: true,
 

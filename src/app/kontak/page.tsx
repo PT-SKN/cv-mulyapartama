@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { WhatsAppIcon } from "@/components/icons";
+import MarketplaceLinks from "@/components/MarketplaceLinks";
 import { siteConfig } from "@/config/site";
 import { salam, waLink } from "@/lib/whatsapp";
 
@@ -40,6 +41,7 @@ export default function KontakPage() {
               Buka peta
             </a>
           </div>
+          <MarketplaceLinks className="act mk" />
           <p className="note" style={{ marginTop: 16 }}>Bawa part lamanya ke toko supaya ukurannya bisa langsung dicocokkan.</p>
         </div>
       </div>

@@ -17,6 +17,11 @@ export type Product = {
   spekDiminta: string;
   satuan: string;
   harga: number;
+  /** Jumlah stok. Kosongkan (null) kalau tidak mau ditampilkan. */
+  stok?: number | null;
+  /** Link produk ini di Shopee / Tokopedia (opsional; kalau kosong pakai link toko). */
+  shopee?: string;
+  tokopedia?: string;
 };
 
 export const products = data as Product[];
@@ -36,6 +41,11 @@ export const mesin: Record<string, { nama: string; judul: string }> = {
   konveyor: { nama: "Konveyor", judul: "Part konveyor" },
   pompa: { nama: "Pompa", judul: "Part pompa" },
 };
+
+export function formatStok(stok: number | null | undefined) {
+  if (stok === null || stok === undefined) return "";
+  return stok > 0 ? `Stok ${stok.toLocaleString("id-ID")}` : "Stok habis";
+}
 
 export const getProduct = (slug: string) => products.find((p) => p.slug === slug);
 

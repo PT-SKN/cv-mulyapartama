@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AddToOrder from "@/components/AddToOrder";
+import MarketplaceLinks from "@/components/MarketplaceLinks";
 import Pic from "@/components/Pic";
 import ProductCard from "@/components/ProductCard";
 import { siteConfig } from "@/config/site";
-import { formatHarga, getProduct, kategori, mesin, products } from "@/lib/catalog";
+import { formatHarga, formatStok, getProduct, kategori, mesin, products } from "@/lib/catalog";
 
 export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
@@ -49,7 +50,14 @@ export default async function ProdukPage({ params }: PageProps<"/produk/[slug]">
           <h1 style={{ fontSize: "clamp(30px,3.6vw,46px)" }}>{p.nama}</h1>
           <p>{p.keterangan}</p>
           <p className="pr">{formatHarga(p.harga)}</p>
+          {formatStok(p.stok) && (
+            <p className={p.stok === 0 ? "stok habis" : "stok"}>
+              {formatStok(p.stok)}
+              {p.stok === 0 && ". Tanya lewat WhatsApp kapan tersedia lagi."}
+            </p>
+          )}
           <AddToOrder slug={p.slug} spekDiminta={p.spekDiminta} />
+          <MarketplaceLinks shopee={p.shopee} tokopedia={p.tokopedia} className="act mk" />
           <dl>
             <div>
               <dt>Kategori</dt>
