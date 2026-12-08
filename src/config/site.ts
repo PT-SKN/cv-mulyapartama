@@ -17,7 +17,7 @@ export const siteConfig = {
   // Link toko marketplace. Kosongkan ("") untuk menyembunyikan tombolnya.
   // Contoh: "https://shopee.co.id/namatoko", "https://www.tokopedia.com/namatoko"
   shopee: "https://shopee.co.id/cv.mulyapartama",
-  tokopedia: "",
+  tokopedia: "https://tk.tokopedia.com/ZSsKdF7D1/",
 
   // true = tampilkan catatan "Katalog contoh" (ubah ke false setelah data produk asli diisi)
   katalogContoh: true,
