@@ -24,7 +24,7 @@ export const siteConfig = {
 
   // LOGO TOKO: taruh file di folder public/brand/ lalu isi path-nya, mis. "/brand/logo.png".
   // Kosong ("") = pakai logo huruf "MP" bawaan.
-  logo: "",
+  logo: "/brand/logo-mark.png",
 
   // BANNER BERANDA (seperti banner toko di Shopee). Taruh gambar 1200x400 di public/brand/
   // lalu daftarkan di sini, mis. ["/brand/banner-1.jpg", "/brand/banner-2.jpg"].

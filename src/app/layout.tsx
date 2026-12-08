@@ -26,10 +26,10 @@ export const metadata: Metadata = {
     "sparepart generator Yamaha",
     "sparepart traktor Yanmar",
   ],
-  openGraph: { type: "website", locale: "id_ID", siteName: siteConfig.nama },
+  openGraph: { type: "website", locale: "id_ID", siteName: siteConfig.nama, images: ["/brand/logo.png"] },
 };
 
-export const viewport: Viewport = { themeColor: "#1453c4" };
+export const viewport: Viewport = { themeColor: "#0a72b5" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
