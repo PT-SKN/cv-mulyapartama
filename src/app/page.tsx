@@ -1,9 +1,9 @@
 import Link from "next/link";
-import { Art, HeroArt } from "@/components/art/Art";
+import { Art } from "@/components/art/Art";
+import ShopBanner from "@/components/ShopBanner";
 import ProductCard from "@/components/ProductCard";
 import Rail from "@/components/Rail";
 import { kategori, products, type Product } from "@/lib/catalog";
-import { salam, waLink } from "@/lib/whatsapp";
 import type { CSSProperties } from "react";
 
 // Deretan "Pilihan part": produk berstok dari tiap kategori, bergiliran.
@@ -26,27 +26,7 @@ const dinding = Object.entries(kategori)
 export default function Home() {
   return (
     <>
-      <section className="hero w">
-        <HeroArt />
-        <h1>Mesin berhenti?</h1>
-        <p>
-          Cari part-nya di sini. {products.length} part untuk mesin diesel, traktor, penggilingan padi, outboard dan
-          generator.
-        </p>
-        <div>
-          <Link className="btn" href="/katalog">
-            Lihat semua part
-          </Link>
-          <a
-            className="btn yel"
-            target="_blank"
-            rel="noopener noreferrer"
-            href={waLink(`${salam}, saya mau kirim foto part lama.`)}
-          >
-            Kirim foto part lama
-          </a>
-        </div>
-      </section>
+      <ShopBanner jumlah={products.length} />
 
       <section className="w sec">
         <div className="hd">

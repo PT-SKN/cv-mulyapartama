@@ -20,7 +20,7 @@ export default function KontakPage() {
           src={siteConfig.mapsEmbedUrl}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
-          style={{ width: "100%", aspectRatio: "4 / 3", border: 0, filter: "grayscale(1) invert(.9)" }}
+          style={{ width: "100%", aspectRatio: "4 / 3", border: 0, borderRadius: 10 }}
         />
         <div>
           <dl style={{ margin: 0 }}>

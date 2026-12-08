@@ -7,6 +7,7 @@ import { openDrawer, useOrder } from "@/lib/order";
 import { waLink, salam } from "@/lib/whatsapp";
 import { WhatsAppIcon } from "./icons";
 import SearchBox from "./SearchBox";
+import { LogoMark } from "./Logo";
 
 const nav = [
   { href: "/katalog", label: "Semua part" },
@@ -36,6 +37,7 @@ export default function Header() {
       </div>
       <header className="bar w">
         <Link className="logo" href="/">
+          <LogoMark size={40} />
           {siteConfig.namaPendek}
         </Link>
         <nav aria-label="Utama">

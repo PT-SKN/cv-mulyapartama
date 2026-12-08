@@ -39,3 +39,9 @@ node scripts/import-shopee.mjs data-import/shopee-catalogue.csv
 ```
 
 Skrip menulis ulang `src/data/products.json` (kategori dan jenis mesin ditebak dari kata kunci di nama produk; aturannya di bagian atas skrip).
+
+## Logo & banner toko
+
+1. Taruh file di `public/brand/` (logo persegi PNG, mis. 512×512; banner 1200×400 JPG/PNG).
+2. Isi di `src/config/site.ts`: `logo: "/brand/logo.png"` dan `banners: ["/brand/banner-1.jpg"]`.
+3. Kosong = logo huruf "MP" dan banner bawaan.

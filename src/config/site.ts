@@ -22,5 +22,14 @@ export const siteConfig = {
   // true = tampilkan catatan "Katalog contoh" (ubah ke false setelah data produk asli diisi)
   katalogContoh: false,
 
+  // LOGO TOKO: taruh file di folder public/brand/ lalu isi path-nya, mis. "/brand/logo.png".
+  // Kosong ("") = pakai logo huruf "MP" bawaan.
+  logo: "",
+
+  // BANNER BERANDA (seperti banner toko di Shopee). Taruh gambar 1200x400 di public/brand/
+  // lalu daftarkan di sini, mis. ["/brand/banner-1.jpg", "/brand/banner-2.jpg"].
+  // Kosong ([]) = pakai banner bawaan.
+  banners: [] as string[],
+
   url: "https://cvmulyapartama.com",
 } as const;
